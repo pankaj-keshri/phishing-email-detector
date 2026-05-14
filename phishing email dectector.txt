@@ -1,0 +1,18 @@
+print("Phishing Email Detector")
+
+phishing_words = ["bank", "password", "click", "login", "free"]
+
+email = input("Enter Email: ")
+
+email = email.lower()
+
+score = 0
+
+for word in phishing_words:
+    if word in email:
+        score += 1
+
+if score >= 2:
+    print("Phishing Email Detected")
+else:
+    print("Safe Email")
